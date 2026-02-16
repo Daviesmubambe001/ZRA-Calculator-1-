@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paye Calculator - Zambia Revenue Authority</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="logo-container">
+            <!-- Using a placeholder for the ZRA Logo -->
+            <div class="zra-logo">
+                <img src="https://www.zra.org.zm/wp-content/uploads/2023/09/ZRA-logo-01.png">
+                <div class="logo-text">
+                    <span>ZAMBIA</span>
+                    <span>REVENUE</span>
+                    <span>AUTHORITY</span>
+                </div>
+                <div class="logo-slogan">
+                    My Tax<br>Your Tax<br>Our Destiny
+                </div>
+            </div>
+        </div>
+        <nav class="top-nav">
+            <a href="#">About Us</a>
+            <a href="#">Tax Payer Charter</a>
+            <a href="#">Tenders</a>
+            <a href="#">Careers</a>
+            <a href="#">Tutorials</a>
+            <a href="#">Contact Us</a>
+        </nav>
+    </div>
+
+    <!-- Main Navigation (Gold Bar) -->
+    <div class="main-nav">
+        <div class="nav-links">
+            <a href="#">HOME</a>
+            <a href="#">REGISTRATIONS</a>
+            <a href="#">BUSINESS</a>
+            <a href="#">CUSTOMS</a>
+            <a href="#">PUBLICATIONS</a>
+            <a href="#">STATISTICS</a>
+            <a href="#">TAX PORTAL</a>
+            <a href="#">TAX TOOLS</a>
+            <a href="#">SMART INVOICE</a>
+            <a href="#">TAXPAYER RELATIONS</a>
+        </div>
+        <div class="search-icon">
+            <i class="fas fa-search"></i>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+        <div class="calculator-card">
+            <h1>Paye Calculator</h1>
+
+            <!-- Input Section -->
+            <div class="input-group">
+                <label for="basicPay">Basic Pay</label>
+                <input type="number" id="basicPay" placeholder="Enter Salary">
+            </div>
+
+            <div class="input-group">
+                <label for="allowances">Allowances</label>
+                <input type="number" id="allowances" placeholder="Enter allowances">
+            </div>
+
+            <!-- Calculated Gross -->
+            <div class="result-row">
+                <span>Gross/Taxable Pay</span>
+                <span id="grossPay">K 0.00</span>
+            </div>
+
+            <!-- Statutory Input -->
+            <div class="input-group">
+                <label for="statutoryContribution">Statutory Contribution</label>
+                <input type="number" id="statutoryContribution" placeholder="Enter allowances">
+            </div>
+
+            <!-- Deductions Display -->
+            <div class="result-row">
+                <span>Napsa 5%</span>
+                <span id="napsa">K 0.00</span>
+            </div>
+
+            <div class="result-row">
+                <span>National Health Insurance</span>
+                <span id="nhima">K 0.00</span>
+            </div>
+
+            <div class="result-row fw-bold">
+                <span>Total Contributions</span>
+                <span id="totalContributions">K 0.00</span>
+            </div>
+
+            <div class="result-row fw-bold">
+                <span>Total Tax Deductions</span>
+                <span id="totalTax">K 0.00</span>
+            </div>
+
+            <div class="result-row fw-bold">
+                <span>Total Deductions</span>
+                <span id="totalDeductions">K 0.00</span>
+            </div>
+
+            <!-- Net Salary Result -->
+            <div class="net-salary-box">
+                <span>Net Salary</span>
+                <span id="netSalary">K 0.00</span>
+            </div>
+
+            <!-- Tax Bands Table -->
+            <h3 class="table-header">PAYE TAX COMPUTATION BANDS 2026</h3>
+            <table class="tax-table">
+                <thead>
+                    <tr>
+                        <th>Tax Bands</th>
+                        <th>Chargeable Income</th>
+                        <th>Tax Rate</th>
+                        <th>Tax Due</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>First K5,100.00 @</td>
+                        <td id="band1-income">0</td>
+                        <td>0%</td>
+                        <td id="band1-tax">0</td>
+                    </tr>
+                    <tr>
+                        <td>Next K5,100.01 but not exceeding K7,100.00</td>
+                        <td id="band2-income">0</td>
+                        <td>20%</td>
+                        <td id="band2-tax">0</td>
+                    </tr>
+                    <tr>
+                        <td>Next K7,100.01 but not exceeding K9,200.00</td>
+                        <td id="band3-income">0</td>
+                        <td>30%</td>
+                        <td id="band3-tax">0</td>
+                    </tr>
+                    <tr>
+                        <td>K9,200.01 and Above</td>
+                        <td id="band4-income">0</td>
+                        <td>37%</td>
+                        <td id="band4-tax">0</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p class="note">Note: Gross pay shows the tax band category used to calculate your tax</p>
+
+            <button id="clearBtn" class="clear-btn">Clear</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>CONTACT US</h4>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Plot No 1704 Kalambo Road / Villa Elizabetha, Lusaka</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>4111</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>advice@zra.org.zm</span>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>OTHER LINKS</h4>
+                <ul>
+                    <li><a href="#">Buy Insurance</a></li>
+                    <li><a href="#">National Pension Scheme Authority</a></li>
+                    <li><a href="#">Bank of Zambia (BOZ)</a></li>
+                    <li><a href="#">Patent and Company Registration Agency</a></li>
+                    <li><a href="#">Ministry of Finance</a></li>
+                    <li><a href="#">Zambia Trade Portal</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col social-col">
+                <h4>SOCIAL MEDIA</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Zambia Revenue Authority. All rights reserved</p>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <div class="chat-bubble">Hi, ask me anything about tax!</div>
+        <div class="chat-icon">
+            <i class="fas fa-robot"></i>
+        </div>
+    </div>
+    
+    <!-- Accessibility Tool -->
+    <div class="accessibility-tool">
+        <i class="fas fa-universal-access"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

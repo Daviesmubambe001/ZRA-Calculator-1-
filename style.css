@@ -1,0 +1,333 @@
+/* General Resets */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header Styling */
+.top-bar {
+    background-color: #0060a9; /* ZRA Blue */
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.zra-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.zra-logo img {
+    height: 50px;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 1.1;
+}
+
+.logo-slogan {
+    margin-left: 10px;
+    font-size: 10px;
+    border-left: 1px solid rgba(255,255,255,0.3);
+    padding-left: 10px;
+    font-style: italic;
+}
+
+.top-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 13px;
+}
+
+.main-nav {
+    background-color: #c5a065; /* Gold/Brown */
+    padding: 0 40px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.search-icon {
+    color: white;
+    cursor: pointer;
+}
+
+/* Main Content Styling */
+.main-content {
+    background-image: url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80'); /* Blurred book placeholder */
+    background-size: cover;
+    background-position: center;
+    padding: 50px 0;
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+}
+
+.calculator-card {
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 100%;
+    max-width: 800px;
+    padding: 40px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.calculator-card h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    background-color: #f2f2f2;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    width: 200px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.fw-bold {
+    font-weight: bold;
+}
+
+.net-salary-box {
+    background-color: #f2f2f2;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+/* Table Styling */
+.table-header {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.tax-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.tax-table th, .tax-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.tax-table th {
+    background-color: #fff;
+    font-weight: bold;
+}
+
+.note {
+    font-size: 12px;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.clear-btn {
+    background-color: #2c72b5;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    display: block;
+    margin: 0 auto;
+}
+
+.clear-btn:hover {
+    background-color: #1a5a96;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #0060a9;
+    color: white;
+    padding: 40px 40px 10px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-col h4 {
+    margin-bottom: 20px;
+    font-size: 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.contact-item {
+    display: flex;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.contact-item i {
+    margin-right: 15px;
+    margin-top: 3px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.social-icons a {
+    color: white;
+    margin-right: 15px;
+    font-size: 18px;
+    background: rgba(255,255,255,0.2);
+    width: 35px;
+    height: 35px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 12px;
+}
+
+/* Chatbot & Accessibility */
+.chatbot-widget {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    align-items: flex-end;
+}
+
+.chat-bubble {
+    background-color: #f0f4f8;
+    color: #0060a9;
+    padding: 15px;
+    border-radius: 20px 20px 0 20px;
+    margin-right: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.chat-icon {
+    background-color: #0099ff;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.accessibility-tool {
+    position: fixed;
+    right: 0;
+    top: 50%;
+    background-color: #0060a9;
+    color: white;
+    padding: 10px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 5px 0 0 5px;
+}
